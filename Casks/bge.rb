@@ -6,7 +6,7 @@ cask "bge" do
       verified: "github.com/dotbge/bge-cli/"
   name "bge"
   desc "Encrypt files and folders with a key or a password (open .bge format)"
-  homepage "https://dotbge.com/"
+  homepage "https://dotbge.app/cli"
 
   livecheck do
     url :url
