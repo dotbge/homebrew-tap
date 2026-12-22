@@ -1,11 +1,11 @@
 cask "bge" do
-  version "0.1.1"
-  sha256 "6028cb819f77869c05d711847e8034bf956cce23a39fbb18af07488ce42710b5"
+  version "0.2.0"
+  sha256 "e087316deb1a34c9212a41da14d6f6ebfb07604a259c05ae6e9f86a90437f0e8"
 
   url "https://github.com/dotbge/bge-cli/releases/download/v#{version}/bge-#{version}-macos-universal.zip",
       verified: "github.com/dotbge/bge-cli/"
   name "bge"
-  desc "Encrypt files and folders with a key or a password (open .bge format)"
+  desc "Local-first file encryption CLI for AI agents and scripts (open .bge format)"
   homepage "https://dotbge.app/cli"
 
   livecheck do
